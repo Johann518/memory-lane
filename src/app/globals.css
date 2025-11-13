@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+
+:root {
+  --font-akzidenz: "Akzidenz Grotesk", sans-serif;
+  --purple-color: #8E4585;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: rgb(43, 3, 51); 
+  color: #f8f8f8;
+  font-family: sans-serif;
+}
+
+/* Loading state for landing page content */
+html.loading, html.loading body {
+  background-color: rgb(43, 3, 51); /* Prevents flash of wrong color */
+}
+
+html.loading .landing-page {
+  opacity: 0;
+  visibility: hidden;
+}
+
+html.loaded .landing-page {
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 0.5s ease;
+}
+
+.app {
+  margin-top: 5rem;
+  margin-bottom: 5rem;
+  display: grid;
+  justify-items: center;
+  row-gap: 7rem;
+}
+
+.profile-list {
+  margin: 0 auto;
+  width: 50%;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+}
+
+@font-face {
+  font-family: 'AkzidenzBold';
+  src: url('/fonts/AkzidGroCFFBol.otf') format('opentype');
+  font-weight: bold;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'AkzidenzReg';
+  src: url('/fonts/AkzidGroCFFReg.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}

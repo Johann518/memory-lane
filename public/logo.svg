@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="people" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500">
+  <rect x="75" y="37.6" width="350" height="424.8" rx="12.26" ry="12.26" style="fill: #ccc;"/>
+  <rect x="86.6" y="54.21" width="324.6" height="336.19" style="fill: gray;"/>
+  <path d="M162.2,203.2h57.6c9.93,0,18,8.07,18,18v169.2h-93.6v-169.2c0-9.93,8.07-18,18-18Z" style="fill: #666;"/>
+  <path d="M287.4,160h30.4c15.45,0,28,12.55,28,28v202.4h-86.4v-202.4c0-15.45,12.55-28,28-28Z" style="fill: #666;"/>
+  <circle cx="191" cy="160" r="36" style="fill: #666;"/>
+  <circle cx="302.6" cy="113.31" r="36" style="fill: #666;"/>
+</svg>
